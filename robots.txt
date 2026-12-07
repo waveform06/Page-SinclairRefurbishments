@@ -1,4 +1,4 @@
-# Sinclair Refurbishments & Decorating
+# Sinclair Refurbishments & Decorations
 # Search engines and AI assistants are welcome to read and cite this site.
 
 User-agent: *
@@ -38,5 +38,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# Once the site has its own domain, add:
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://sinclairdecorations.co.uk/sitemap.xml
